@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Visual Crowd Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Visual Crowd Management</h2>
+
+<div class="inputs">
+    <label>Zone Name:</label>
+    <input type="text" id="name">
+
+    <label>Capacity:</label>
+    <input type="number" id="capacity">
+
+    <label>People:</label>
+    <input type="number" id="people">
+
+    <button onclick="addZone()">Add Zone</button>
+    <button onclick="drawZones()">Draw Zones</button>
+</div>
+
+<canvas id="zoneCanvas" width="500" height="400"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
